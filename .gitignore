@@ -1,0 +1,29 @@
+#Terraform
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+#Folders I've created
+data/*
+!data/.gitkeep
+#Experimenting with SSL/TLS; adding for security.
+certs/
+*.pem
+*.key
+*.crt
+# OS generated files
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+.DS_Store
